@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="Style_Gorras.css">
+    <link href="https://fonts.googleapis.com/css2?family=Danfo&family=Orbitron:wght@400..900&family=Oxanium:wght@200..800&family=Pirata+One&family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Sixtyfour+Convergence&family=Sofia+Sans:ital,wght@0,1..1000;1,1..1000&display=swap" rel="stylesheet">
+    <title>Addidas</title>
+</head>
+<body>
+    <header>
+        <h1>Gorras New Era</h1>
+    </header>
+
+    <main>
+        <section>
+            <form>
+                <div id="div1">
+                    <label>Catalogo:</label>
+                    <select name="modelos" id="modelos">
+                        <option value="0">Selecciona Modelo</option>
+                        <option value="1">Los Angeles Dodgers</option>
+                        <option value="2">Toronto Blue Jays</option>
+                        <option value="3">New York Yankes</option>
+                        <option value="4">Boston Red Sox</option>
+                        <option value="5">Houston Astros</option>
+                    </select>
+                </div>
+
+                <div>
+                    <img src="la.png" width="110px" height="110px" id="img01"> <img src="toronto.png" width="110px" id="img02">  <img src="yankes.png" width="110px" id="img03">  <img src="boston.png" width="110px" id="img04"> <img src="astros.png" width="110px" id="img05">  
+                </div>
+
+                <div id="div2">
+                    <label>Talla:</label>
+                    <label>Cantidad:</label>
+                    <br>
+                    <input type="checkbox" name="talla" id="talla"><label>  7 USA</label>
+                    <input type="number" name="cant" id="cant" placeholder="Cant." min="1" max="6">
+                    <br>
+                    <input type="checkbox" name="talla" id="talla"><label>7 1/8 USA</label>
+                    <input type="number" name="cant" id="cant" placeholder="Cant." min="1" max="6">
+                    <br>
+                    <input type="checkbox" name="talla" id="talla"><label>7 1/4 USA</label>
+                    <input type="number" name="cant" id="cant" placeholder="Cant." min="1" max="6">
+                    <br>
+                    <input type="checkbox" name="talla" id="talla"><label>7 3/8 USA</label>
+                    <input type="number" name="cant" id="cant" placeholder="Cant." min="1" max="6">
+                    <br>
+                    <input type="checkbox" name="talla" id="talla"><label>7 1/2 USA</label>
+                    <input type="number" name="cant" id="cant" placeholder="Cant." min="1" max="6">
+                    <br>
+                </div>
+
+                <div id="div3">
+                    <label>Cupón:</label>
+                    <input type="text" id="cpn" name="cpn" placeholder="Canjea Tu Cupón">
+                </div>
+
+                <input type="submit" value="Agregar al carrito" class="btn" id="agregar">
+            </form>
+        </section>
+
+        <section>
+            <a href="index.html" id="Volver">Volver al Inicio</a>
+        </section>
+    </main>
+    
+</body>
+</html>

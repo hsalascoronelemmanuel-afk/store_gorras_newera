@@ -1,0 +1,144 @@
+html
+{
+    height: 100%;
+}
+body
+{
+    
+    background: -webkit-repeating-linear-gradient(rgb(20, 82, 199),rgb(0, 3, 10));
+    height: 100%;
+}
+
+header
+{
+    margin: 20px;
+    border: 4px double white;
+    border-radius: 2px;
+    background-color: rgb(37,52,79);
+    width: 600px;
+    animation: anim1 5s linear 0s infinite normal none;
+}
+
+h1
+{
+    color: white;
+    text-align: center;
+    font-family: "Prompt", sans-serif;
+    position: relative;
+    animation: anim1 6s ease 0s infinite linear none;
+}
+
+@keyframes anim1
+{
+    0%
+    {
+        width: 50%;
+        height: 75px;
+    }
+    25%
+    {
+        width: 75%;
+        height: 85px;
+    }
+    50%
+    {
+        width: 100%;
+        height: 95px;
+    }
+    75%
+    {
+        width: 75%;
+        height: 85px;
+    }
+    100%
+    {
+        width: 50%;
+        height: 75px;
+    }
+}
+
+
+#sec1
+{
+    text-align: center;
+    /* background-color: rgb(1, 11, 30); */
+    border-radius: 4px;
+    margin-left: 10px;
+    height: 300px;
+    padding: 5px;
+    border: 4px solid rgb(6, 75, 185);
+
+}
+
+#img1
+{
+    animation: anim2 2s linear 0s infinite alternate none;
+    position: relative;
+    
+}
+
+@keyframes anim2
+{
+    0%
+    {
+        left:0px;
+    }
+    100%
+    {
+        left: 100px;
+    }
+}
+
+#pre1
+{
+    text-align: center;
+    margin: 20px;
+    color: rgb(242, 239, 239);
+    /* background-color: rgb(37,52,79); */
+    border: 4px solid rgb(6, 75, 185);
+    border-radius: 3px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 16px;
+}
+
+#cat
+{
+    background-color:  rgba(3, 221, 246, 0.578);
+    border-radius: 2px;
+    color: black;
+    border: 2px double rgb(238, 239, 239);
+}
+#sec3
+{
+    text-align: center;
+    color: rgb(10, 10, 10);
+    /* background-color: rgb(37,52,79); */
+    border: 4px solid rgb(6, 75, 185);
+    border-radius: 4px;
+    font-size: 20px;
+    margin: 20px;
+    padding: 5px;
+}
+
+#img2
+{
+    text-align: center;
+    border-radius: 5px;
+}
+#pre2
+{
+    text-align: center;
+    color: rgb(241, 241, 243);
+    font-size: 15px;
+    margin: 20px;
+    /* background-color: rgb(37,52,79); */
+    border: 6px solid rgb(6, 75, 185);
+    padding: 4px;
+    border-radius: 4px;
+}
+
+
+#lig
+{
+    color: rgb(255, 255, 255);
+}

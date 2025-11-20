@@ -1,0 +1,112 @@
+html
+{
+    height: 100%;
+}
+
+body
+{
+    background: -webkit-repeating-linear-gradient(rgb(6, 1, 21) , rgb(79, 37, 148) ,rgb(11, 2, 25));
+}
+header
+{
+    margin: 20px;
+    border: 4px double rgb(247, 246, 244);
+    border-radius: 2px;
+    margin-left: 10px;
+
+}
+h1
+{
+    font-family: "Sofia Sans", sans-serif;
+    text-align: center;
+    font-size: 40px;
+    color: white;
+    position: relative;
+    box-sizing: 10px;
+    
+    animation: animuno 3s linear 0s infinite alternate none;
+}
+
+@keyframes animuno
+{
+    0%
+    {
+        left: 0px;
+        background-color: black;
+        border-radius: 10px;
+    }
+    50%
+    {
+        background-color: black;
+        border-radius: 10px;
+    }
+    100%
+    {
+        left: 350px;
+        background-color: black;
+        border-radius: 10px ;
+    }
+}
+
+#div1
+{
+    margin: 20px;
+    border: 5px solid rgb(241, 243, 237);
+    /* background-color: rgba(9, 29, 247, 0.496); */
+
+    padding: 4px;
+    text-align: center;
+    color: rgb(252, 252, 252);
+    margin-left: 10px;
+}
+
+#img01 , #img02 , #img03 , #img04 , #img05
+{
+    margin-left: 150px;
+    text-align: center;
+    border: 4px double ;
+    
+}
+
+#div2
+{
+    margin: 20px;
+    text-align: center;
+    font-size: 17px;
+    color: rgb(251, 251, 251);
+    border: 5px solid rgb(241, 243, 237);
+    /* background-color: rgba(9, 29, 247, 0.496); */
+
+    margin-left: 10px;
+    padding: 4px;
+}
+
+#div3
+{
+    margin: 15px;
+    text-align: center;
+    /* background-color: rgba(9, 29, 247, 0.496); */
+    padding: 5px;
+    border: 4px solid white;
+    color: white;
+    margin-left: 10px;
+
+}
+
+
+input[type=submit]
+{
+    margin: 15px;
+    border: 3px solid white;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-align: center;
+    border-radius: 4px;
+    background-color: rgb(170, 0, 255);
+    color: white;
+    width: 150px;
+}
+
+#Volver
+{
+    color: white;
+}
